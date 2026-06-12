@@ -1,0 +1,48 @@
+{
+  "name": "@harmonixjs/shard",
+  "version": "1.0.0",
+  "description": "Automated Discord sharding for HarmonixJS",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "harmonixjs",
+    "discord",
+    "sharding",
+    "typescript"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "peerDependencies": {
+    "@harmonixjs/core": "^2.0.0",
+    "discord.js": "^14.26.4"
+  },
+  "devDependencies": {
+    "@harmonixjs/core": "file:../core",
+    "@types/node": "^20.14.0",
+    "discord.js": "^14.26.4",
+    "typescript": "^5.4.0"
+  }
+}
